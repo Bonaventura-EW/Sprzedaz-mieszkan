@@ -641,7 +641,7 @@
  },
  "nałęczowska 18a": {
   "result": null,
-  "ts": 1795272381.08218
+  "ts": 1795880428.3380744
  },
  "grażyny": {
   "result": {
@@ -4269,7 +4269,7 @@
  },
  "gen. władysława sikorskiego": {
   "result": null,
-  "ts": 1795272376.2844536
+  "ts": 1795880423.5733583
  },
  "cyruliczej": {
   "result": {
@@ -5113,7 +5113,7 @@
  },
  "garbarska 18a": {
   "result": null,
-  "ts": 1795272371.961048
+  "ts": 1795880419.2503579
  },
  "lędzian": {
   "result": {
@@ -5333,7 +5333,7 @@
  },
  "garbraska": {
   "result": null,
-  "ts": 1795272373.5004866
+  "ts": 1795880420.5501094
  },
  "organowej": {
   "result": {
@@ -6853,7 +6853,7 @@
  },
  "kraśnickich": {
   "result": null,
-  "ts": 1795272370.3690255
+  "ts": 1795880417.681746
  },
  "kredowa": {
   "result": {
@@ -7617,7 +7617,7 @@
  },
  "kwitnąca": {
   "result": null,
-  "ts": 1795272375.0509944
+  "ts": 1795880422.104981
  },
  "altanowa": {
   "result": {
@@ -8093,7 +8093,7 @@
  },
  "gen. wł. sikorskiego": {
   "result": null,
-  "ts": 1795272377.8444836
+  "ts": 1795880425.142494
  },
  "różanej": {
   "result": {
@@ -13609,7 +13609,7 @@
  },
  "swidnik|gen. s. roweckiego": {
   "result": null,
-  "ts": 1795272379.4452658
+  "ts": 1795880426.7232225
  },
  "swidnik|spadochroniarzy": {
   "result": {
@@ -16528,7 +16528,7 @@
  },
  "przyjaźni 5": {
   "result": null,
-  "ts": 1795214604.1709108
+  "ts": 1795880429.5864713
  },
  "rva:51.2454,22.5109": {
   "result": {
@@ -16748,7 +16748,7 @@
  },
  "bolesława stachonia": {
   "result": null,
-  "ts": 1795214609.7442966
+  "ts": 1795880437.0348327
  },
  "stachonia": {
   "result": null,
@@ -17132,11 +17132,11 @@
  },
  "kompozytor": {
   "result": null,
-  "ts": 1795214605.4723856
+  "ts": 1795880431.1007166
  },
  "kaczyńskiego": {
   "result": null,
-  "ts": 1795214606.8775964
+  "ts": 1795880432.3394792
  },
  "rva:51.2250,22.4845": {
   "result": {
@@ -17780,7 +17780,7 @@
  },
  "koncertowa 7": {
   "result": null,
-  "ts": 1795214608.22775
+  "ts": 1795880433.9483306
  },
  "rva:51.2748,22.5454": {
   "result": {
@@ -17800,7 +17800,7 @@
  },
  "koralowa 11": {
   "result": null,
-  "ts": 1795272382.6467154
+  "ts": 1795880435.4908173
  },
  "rva:51.2470,22.5533": {
   "result": {
@@ -18742,5 +18742,21 @@
    "city": "Lublin"
   },
   "ts": 1795798100.0367756
+ },
+ "rva:51.2346,22.5806": {
+  "result": {
+   "road": "Garbarska",
+   "district": "Kośminek",
+   "city": "Lublin"
+  },
+  "ts": 1795880438.666337
+ },
+ "rva:51.2639,22.5753": {
+  "result": {
+   "road": "Bazylianówka",
+   "district": "Ponikwoda",
+   "city": "Lublin"
+  },
+  "ts": 1795880440.0568056
  }
 }
