@@ -5101,7 +5101,7 @@
  },
  "piłudskiego": {
   "result": null,
-  "ts": 1795358568.98181
+  "ts": 1795966897.1266098
  },
  "pozytywistów": {
   "result": {
@@ -16600,7 +16600,7 @@
  },
  "wincentego witosa": {
   "result": null,
-  "ts": 1795358572.732203
+  "ts": 1795966902.814734
  },
  "rva:51.2363,22.5463": {
   "result": {
@@ -17420,7 +17420,7 @@
  },
  "daszyńskiego 3": {
   "result": null,
-  "ts": 1795358570.308412
+  "ts": 1795966898.3342917
  },
  "oś. paderewskiego": {
   "result": null,
@@ -18758,5 +18758,13 @@
    "city": "Lublin"
   },
   "ts": 1795880440.0568056
+ },
+ "relaksowa 16": {
+  "result": null,
+  "ts": 1795966899.9082057
+ },
+ "kochanowskiego 4": {
+  "result": null,
+  "ts": 1795966901.555522
  }
 }
