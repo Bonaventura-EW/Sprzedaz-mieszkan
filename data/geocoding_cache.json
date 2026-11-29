@@ -3049,7 +3049,7 @@
  },
  "turkusowa 10": {
   "result": null,
-  "ts": 1783362235.5182507
+  "ts": 1795992330.7448735
  },
  "jana sawy": {
   "result": {
@@ -3541,7 +3541,7 @@
  },
  "zbigniewa herberta 6": {
   "result": null,
-  "ts": 1793365553.5700197
+  "ts": 1795992333.6448355
  },
  "montażowa": {
   "result": {
@@ -18766,5 +18766,21 @@
  "kochanowskiego 4": {
   "result": null,
   "ts": 1795966901.555522
+ },
+ "wolińskiego 31": {
+  "result": null,
+  "ts": 1795992332.1659408
+ },
+ "jemiołowa 1": {
+  "result": null,
+  "ts": 1795992335.2283466
+ },
+ "rva:51.2562,22.5514": {
+  "result": {
+   "road": "Niccolo Paganiniego",
+   "district": "Czechów Południowy",
+   "city": "Lublin"
+  },
+  "ts": 1795992336.9084969
  }
 }
