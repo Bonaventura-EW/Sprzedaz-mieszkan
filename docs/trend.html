@@ -518,7 +518,7 @@ function buildUI(generated){
         </div>
         <div class="vel-h3">Market Velocity (aktywność rynku)</div>
         <div class="vel-bar"><div class="vel-fill" id="velFill" style="width:0"><span id="velTxt"></span></div></div>
-        <div class="vel-zones">0–30: rynek słaby · 31–60: umiarkowany · 61–80: aktywny · 81+: bardzo aktywny</div>
+        <div class="vel-zones">0–254: rynek słaby · 254–332: umiarkowany · 332–374: aktywny · 374+: bardzo aktywny</div>
         <div class="vel-h3">Rozkład dzienny (ostatnie 7 dni)</div>
         <div class="vel-days" id="velDays"></div>
         <div class="vel-head" style="margin-top:22px">
@@ -1188,11 +1188,15 @@ function makeFlowChart(cfg){
 // manifest 2026-10-26-velocity-history-chart → issue #39). Jedna seria dla
 // całego rynku (nie per profil/kategoria) — tiles/pasek/rozkład to zawsze
 // OSTATNI pełny punkt, historia to osobny mini-wykres z własnym zakresem.
+// FIX: progi stref przeliczone na kwartyle naszego realnego rozkładu
+// (158 dni, build_velocity): p25=254, p50=280, p75=332, p90=374 — brata progi
+// 0-30/31-60/61-80/81+ (skala 0-100) były tu bezużyteczne, bo nasza skala
+// (0-416, mediana 280) wpychała praktycznie każdy dzień w "81+".
 const VEL_ZONES = [
-  { lo: 0, hi: 30, name: 'słaby', fill: '#37c26b' },
-  { lo: 30, hi: 60, name: 'umiarkowany', fill: '#a3c43a' },
-  { lo: 60, hi: 80, name: 'aktywny', fill: '#f5b942' },
-  { lo: 80, hi: Infinity, name: 'bardzo aktywny', fill: '#e8624c' },
+  { lo: 0, hi: 254, name: 'słaby', fill: '#37c26b' },
+  { lo: 254, hi: 332, name: 'umiarkowany', fill: '#a3c43a' },
+  { lo: 332, hi: 374, name: 'aktywny', fill: '#f5b942' },
+  { lo: 374, hi: Infinity, name: 'bardzo aktywny', fill: '#e8624c' },
 ];
 function velZoneOf(v){ return VEL_ZONES.find(z => v <= z.hi) || VEL_ZONES[VEL_ZONES.length - 1]; }
 let velRange = 180;   // dni; 0 = cała historia
