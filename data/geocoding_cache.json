@@ -4585,7 +4585,7 @@
  },
  "mełgiewska 7-9": {
   "result": null,
-  "ts": 1795542870.886109
+  "ts": 1796179913.6789224
  },
  "mełgiewskiej": {
   "result": {
@@ -8289,7 +8289,7 @@
  },
  "kwitnącej": {
   "result": null,
-  "ts": 1795542873.7920933
+  "ts": 1796179916.1702077
  },
  "rva:51.2732,22.5050": {
   "result": {
@@ -14537,7 +14537,7 @@
  },
  "zamojska 39": {
   "result": null,
-  "ts": 1794322857.2155633
+  "ts": 1796179929.91095
  },
  "rva:51.2239,22.4979": {
   "result": {
@@ -15011,7 +15011,7 @@
  },
  "turkuso": {
   "result": null,
-  "ts": 1795542884.1923285
+  "ts": 1796179925.55769
  },
  "rva:51.2326,22.4924": {
   "result": {
@@ -15987,7 +15987,7 @@
  },
  "cicha 4": {
   "result": null,
-  "ts": 1795542887.4404263
+  "ts": 1796179928.6051664
  },
  "mieczysławy ćwiklińskiej": {
   "result": {
@@ -16272,7 +16272,7 @@
  },
  "gospodarcza 22": {
   "result": null,
-  "ts": 1795542876.6853251
+  "ts": 1796179919.4192069
  },
  "rva:51.2161,22.6935": {
   "result": {
@@ -16832,7 +16832,7 @@
  },
  "kasztelańska 29": {
   "result": null,
-  "ts": 1795542878.244714
+  "ts": 1796179920.9958353
  },
  "brata alberta": {
   "result": {
@@ -17220,7 +17220,7 @@
  },
  "niepodległości 5": {
   "result": null,
-  "ts": 1795542881.387538
+  "ts": 1796179922.8476477
  },
  "rva:51.2759,22.5907": {
   "result": {
@@ -17496,7 +17496,7 @@
  },
  "kard. stefana wyszyńskiego": {
   "result": null,
-  "ts": 1795542893.3066714
+  "ts": 1796179940.3063955
  },
  "rva:51.2212,22.5743": {
   "result": {
@@ -17868,7 +17868,7 @@
  },
  "wileńskiejprzystanki": {
   "result": null,
-  "ts": 1795542882.6655695
+  "ts": 1796179924.3853931
  },
  "ogrodowej": {
   "result": {
@@ -18201,7 +18201,7 @@
  },
  "tomasz zana": {
   "result": null,
-  "ts": 1795542885.7231195
+  "ts": 1796179926.8941336
  },
  "rva:51.2065,22.5445": {
   "result": {
@@ -18473,7 +18473,7 @@
  },
  "swidnik|henryka wolińskiego": {
   "result": null,
-  "ts": 1795542875.3550043
+  "ts": 1796179917.7653992
  },
  "karkonoska": {
   "result": {
@@ -18874,5 +18874,89 @@
    "city": "Świdnik"
   },
   "ts": 1796066827.0584588
+ },
+ "hutnicza 16": {
+  "result": null,
+  "ts": 1796179931.2380102
+ },
+ "jana kilińskiego": {
+  "result": {
+   "lat": 51.2552029,
+   "lon": 22.5143611,
+   "name": "Jana Kilińskiego"
+  },
+  "ts": 1796179932.5770512
+ },
+ "jemiołowej": {
+  "result": {
+   "lat": 51.2699627,
+   "lon": 22.5026176,
+   "name": "Jemiołowa"
+  },
+  "ts": 1796179935.4990776
+ },
+ "swidnik|chabrowa": {
+  "result": {
+   "lat": 51.2144645,
+   "lon": 22.6820457,
+   "name": "Chabrowa"
+  },
+  "ts": 1796179937.1126049
+ },
+ "swidnik|morwowa": {
+  "result": {
+   "lat": 51.209638,
+   "lon": 22.701877,
+   "name": "Morwowa"
+  },
+  "ts": 1796179938.6897104
+ },
+ "rva:51.2155,22.7063": {
+  "result": {
+   "road": "Racławicka",
+   "district": "Osiedle Brzeziny I",
+   "city": "Świdnik"
+  },
+  "ts": 1796179941.9395037
+ },
+ "rva:51.2043,22.5600": {
+  "result": {
+   "road": "Diamentowa",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796179943.2261102
+ },
+ "rva:51.2043,22.5603": {
+  "result": {
+   "road": "Zemborzycka",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796179944.84288
+ },
+ "rva:51.2041,22.5601": {
+  "result": {
+   "road": "Diamentowa",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796179946.038408
+ },
+ "rva:51.2046,22.5600": {
+  "result": {
+   "road": "Diamentowa",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796179947.692069
+ },
+ "rva:51.2042,22.5603": {
+  "result": {
+   "road": "Zemborzycka",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796179948.9051821
  }
 }
