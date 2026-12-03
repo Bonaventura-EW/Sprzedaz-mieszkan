@@ -15175,7 +15175,7 @@
  },
  "pana tadeusza 4": {
   "result": null,
-  "ts": 1789417324.095501
+  "ts": 1796283604.7096937
  },
  "swidnik|kalinowej": {
   "result": {
@@ -16240,11 +16240,11 @@
  },
  "wileńska-lsm": {
   "result": null,
-  "ts": 1795627313.8943572
+  "ts": 1796283594.232322
  },
  "wileńskiej-lsm": {
   "result": null,
-  "ts": 1795627315.4681966
+  "ts": 1796283595.7879875
  },
  "radzyńskiej": {
   "result": {
@@ -16336,11 +16336,11 @@
  },
  "kwarcowa kawalerka": {
   "result": null,
-  "ts": 1795627316.9936984
+  "ts": 1796283597.141641
  },
  "racławickiej": {
   "result": null,
-  "ts": 1795627321.0609655
+  "ts": 1796283601.5746977
  },
  "juliusza słowackiego": {
   "result": {
@@ -18241,7 +18241,7 @@
  },
  "choiny 1": {
   "result": null,
-  "ts": 1795627322.646773
+  "ts": 1796283603.1338336
  },
  "rva:51.2232,22.6125": {
   "result": {
@@ -18557,7 +18557,7 @@
  },
  "bychawskiej": {
   "result": null,
-  "ts": 1795627330.4564173
+  "ts": 1796283608.9126065
  },
  "rva:51.2469,22.5487": {
   "result": {
@@ -18958,5 +18958,65 @@
    "city": "Lublin"
   },
   "ts": 1796179948.9051821
+ },
+ "mickiewicza 5": {
+  "result": null,
+  "ts": 1796283611.5157292
+ },
+ "rva:51.2284,22.5866": {
+  "result": {
+   "road": "Krańcowa",
+   "district": "Kośminek",
+   "city": "Lublin"
+  },
+  "ts": 1796283612.9142604
+ },
+ "rva:51.1978,22.5873": {
+  "result": {
+   "road": "Sebastiana Klonowica",
+   "district": "Abramowice",
+   "city": "Lublin"
+  },
+  "ts": 1796283614.4920843
+ },
+ "szymona szymonowica": {
+  "result": {
+   "lat": 51.1979391,
+   "lon": 22.5876291,
+   "name": "Szymona Szymonowica"
+  },
+  "ts": 1796283615.846881
+ },
+ "rva:51.2180,22.5457": {
+  "result": {
+   "road": "Medalionów",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796283617.1083603
+ },
+ "rva:51.2477,22.5523": {
+  "result": {
+   "road": "Krakowskie Przedmieście",
+   "district": "Śródmieście",
+   "city": "Lublin"
+  },
+  "ts": 1796283618.7117486
+ },
+ "rva:51.2712,22.5052": {
+  "result": {
+   "road": "Zbożowa",
+   "district": "Sławin",
+   "city": "Lublin"
+  },
+  "ts": 1796283620.2249784
+ },
+ "rva:51.2183,22.7021": {
+  "result": {
+   "road": "Niepodległości",
+   "district": null,
+   "city": "Świdnik"
+  },
+  "ts": 1796283621.612655
  }
 }
