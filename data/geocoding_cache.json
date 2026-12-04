@@ -4281,7 +4281,7 @@
  },
  "migdałowa 4": {
   "result": null,
-  "ts": 1795798075.3427756
+  "ts": 1796426538.7328794
  },
  "bukowa": {
   "result": {
@@ -15695,7 +15695,7 @@
  },
  "obrońców lublin": {
   "result": null,
-  "ts": 1795798076.5269997
+  "ts": 1796426540.3345425
  },
  "strażacka": {
   "result": {
@@ -15715,7 +15715,7 @@
  },
  "racławickie 40": {
   "result": null,
-  "ts": 1795798077.7704158
+  "ts": 1796426542.0072126
  },
  "hugo kołłątaja": {
   "result": null,
@@ -16484,7 +16484,7 @@
  },
  "niepodległości 27": {
   "result": null,
-  "ts": 1791466787.1110148
+  "ts": 1796426549.6731527
  },
  "rva:51.2498,22.5678": {
   "result": {
@@ -17948,7 +17948,7 @@
  },
  "hotelowej": {
   "result": null,
-  "ts": 1795798080.5592186
+  "ts": 1796426545.1960835
  },
  "swidnik|hotelowej": {
   "result": {
@@ -19038,5 +19038,17 @@
    "city": "Lublin"
   },
   "ts": 1796374760.0640993
+ },
+ "kusocińskiego": {
+  "result": null,
+  "ts": 1796426546.5183194
+ },
+ "pączka": {
+  "result": {
+   "lat": 51.2557,
+   "lon": 22.5593137,
+   "name": "Antoniego Pączka"
+  },
+  "ts": 1796426547.7425497
  }
 }
