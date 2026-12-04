@@ -621,7 +621,7 @@
  },
  "gabriela narutowicza": {
   "result": null,
-  "ts": 1795712499.2736282
+  "ts": 1796374741.7246609
  },
  "granata": {
   "result": {
@@ -3077,7 +3077,7 @@
  },
  "józefa piłsudskiego": {
   "result": null,
-  "ts": 1795712500.9850473
+  "ts": 1796374743.389299
  },
  "józefa śliwińskiego": {
   "result": {
@@ -3401,7 +3401,7 @@
  },
  "marii curie-skłodowskiej": {
   "result": null,
-  "ts": 1795712506.6938367
+  "ts": 1796374749.1192117
  },
  "herbowa 8": {
   "result": null,
@@ -4441,7 +4441,7 @@
  },
  "racławickich": {
   "result": null,
-  "ts": 1795712508.2770467
+  "ts": 1796374750.2909932
  },
  "noskowskiego": {
   "result": {
@@ -4469,7 +4469,7 @@
  },
  "aleksandra czekanowskiego": {
   "result": null,
-  "ts": 1795712502.590815
+  "ts": 1796374745.010051
  },
  "krasińskiego": {
   "result": {
@@ -15631,7 +15631,7 @@
  },
  "racławicka": {
   "result": null,
-  "ts": 1795712511.985926
+  "ts": 1796374751.888618
  },
  "rva:51.2639,22.5765": {
   "result": {
@@ -16732,7 +16732,7 @@
  },
  "aleje racławickie 10": {
   "result": null,
-  "ts": 1795712513.304871
+  "ts": 1796374753.476611
  },
  "balladyny 2": {
   "result": null,
@@ -17692,7 +17692,7 @@
  },
  "swidnik|krasińskiego": {
   "result": null,
-  "ts": 1795712514.5028005
+  "ts": 1796374754.6798277
  },
  "rva:51.2056,22.5519": {
   "result": {
@@ -19018,5 +19018,25 @@
    "city": "Świdnik"
   },
   "ts": 1796283621.612655
+ },
+ "paryska 6": {
+  "result": null,
+  "ts": 1796374756.24099
+ },
+ "paryskiej": {
+  "result": {
+   "lat": 51.2693888,
+   "lon": 22.5508346,
+   "name": "Paryska"
+  },
+  "ts": 1796374758.79825
+ },
+ "rva:51.2559,22.4914": {
+  "result": {
+   "road": "Sławin",
+   "district": "Szerokie",
+   "city": "Lublin"
+  },
+  "ts": 1796374760.0640993
  }
 }
