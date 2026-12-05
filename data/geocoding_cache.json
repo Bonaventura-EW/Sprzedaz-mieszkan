@@ -4269,7 +4269,7 @@
  },
  "gen. władysława sikorskiego": {
   "result": null,
-  "ts": 1795880423.5733583
+  "ts": 1796485566.0446312
  },
  "cyruliczej": {
   "result": {
@@ -5113,7 +5113,7 @@
  },
  "garbarska 18a": {
   "result": null,
-  "ts": 1795880419.2503579
+  "ts": 1796485562.0826333
  },
  "lędzian": {
   "result": {
@@ -5333,7 +5333,7 @@
  },
  "garbraska": {
   "result": null,
-  "ts": 1795880420.5501094
+  "ts": 1796485563.4025402
  },
  "organowej": {
   "result": {
@@ -6853,7 +6853,7 @@
  },
  "kraśnickich": {
   "result": null,
-  "ts": 1795880417.681746
+  "ts": 1796485560.4974332
  },
  "kredowa": {
   "result": {
@@ -7617,7 +7617,7 @@
  },
  "kwitnąca": {
   "result": null,
-  "ts": 1795880422.104981
+  "ts": 1796485564.7599676
  },
  "altanowa": {
   "result": {
@@ -8093,7 +8093,7 @@
  },
  "gen. wł. sikorskiego": {
   "result": null,
-  "ts": 1795880425.142494
+  "ts": 1796485567.6133394
  },
  "różanej": {
   "result": {
@@ -13609,7 +13609,7 @@
  },
  "swidnik|gen. s. roweckiego": {
   "result": null,
-  "ts": 1795880426.7232225
+  "ts": 1796485569.2192676
  },
  "swidnik|spadochroniarzy": {
   "result": {
@@ -16400,7 +16400,7 @@
  },
  "daliowa 16": {
   "result": null,
-  "ts": 1791380035.7019284
+  "ts": 1796485579.772303
  },
  "relaksowa 12": {
   "result": null,
@@ -16528,7 +16528,7 @@
  },
  "przyjaźni 5": {
   "result": null,
-  "ts": 1795880429.5864713
+  "ts": 1796485570.6146493
  },
  "rva:51.2454,22.5109": {
   "result": {
@@ -16748,7 +16748,7 @@
  },
  "bolesława stachonia": {
   "result": null,
-  "ts": 1795880437.0348327
+  "ts": 1796485578.2247958
  },
  "stachonia": {
   "result": null,
@@ -17132,11 +17132,11 @@
  },
  "kompozytor": {
   "result": null,
-  "ts": 1795880431.1007166
+  "ts": 1796485572.1358137
  },
  "kaczyńskiego": {
   "result": null,
-  "ts": 1795880432.3394792
+  "ts": 1796485573.7333012
  },
  "rva:51.2250,22.4845": {
   "result": {
@@ -17780,7 +17780,7 @@
  },
  "koncertowa 7": {
   "result": null,
-  "ts": 1795880433.9483306
+  "ts": 1796485575.3140373
  },
  "rva:51.2748,22.5454": {
   "result": {
@@ -17800,7 +17800,7 @@
  },
  "koralowa 11": {
   "result": null,
-  "ts": 1795880435.4908173
+  "ts": 1796485576.8571055
  },
  "rva:51.2470,22.5533": {
   "result": {
@@ -19050,5 +19050,13 @@
    "name": "Antoniego Pączka"
   },
   "ts": 1796426547.7425497
+ },
+ "rva:51.2468,22.5365": {
+  "result": {
+   "road": "Józefa Bema",
+   "district": "Wieniawa",
+   "city": "Lublin"
+  },
+  "ts": 1796485581.1885908
  }
 }
