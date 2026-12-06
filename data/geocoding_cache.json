@@ -3049,7 +3049,7 @@
  },
  "turkusowa 10": {
   "result": null,
-  "ts": 1795992330.7448735
+  "ts": 1796597434.262371
  },
  "jana sawy": {
   "result": {
@@ -3541,7 +3541,7 @@
  },
  "zbigniewa herberta 6": {
   "result": null,
-  "ts": 1795992333.6448355
+  "ts": 1796597437.1451337
  },
  "montażowa": {
   "result": {
@@ -18769,7 +18769,7 @@
  },
  "wolińskiego 31": {
   "result": null,
-  "ts": 1795992332.1659408
+  "ts": 1796597435.64452
  },
  "jemiołowa 1": {
   "result": null,
@@ -19086,5 +19086,9 @@
    "city": "Lublin"
   },
   "ts": 1796572059.423138
+ },
+ "krańcowa 109": {
+  "result": null,
+  "ts": 1796597438.6215684
  }
 }
