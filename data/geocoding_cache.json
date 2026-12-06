@@ -5101,7 +5101,7 @@
  },
  "piłudskiego": {
   "result": null,
-  "ts": 1795966897.1266098
+  "ts": 1796572051.5753086
  },
  "pozytywistów": {
   "result": {
@@ -16600,7 +16600,7 @@
  },
  "wincentego witosa": {
   "result": null,
-  "ts": 1795966902.814734
+  "ts": 1796572053.199314
  },
  "rva:51.2363,22.5463": {
   "result": {
@@ -18765,7 +18765,7 @@
  },
  "kochanowskiego 4": {
   "result": null,
-  "ts": 1795966901.555522
+  "ts": 1796572054.91083
  },
  "wolińskiego 31": {
   "result": null,
@@ -19070,5 +19070,21 @@
    "name": "Stanisława Węglarza"
   },
   "ts": 1796510767.8659017
+ },
+ "parkowej": {
+  "result": {
+   "lat": 51.2393594,
+   "lon": 22.5751362,
+   "name": "Parkowa"
+  },
+  "ts": 1796572057.773127
+ },
+ "rva:51.2394,22.5751": {
+  "result": {
+   "road": "Parkowa",
+   "district": "Bronowice",
+   "city": "Lublin"
+  },
+  "ts": 1796572059.423138
  }
 }
