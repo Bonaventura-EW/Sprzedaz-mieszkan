@@ -9349,7 +9349,7 @@
  },
  "głęboka 23": {
   "result": null,
-  "ts": 1796066811.394708
+  "ts": 1796673041.6742575
  },
  "nadbytrzycka": {
   "result": null,
@@ -9785,7 +9785,7 @@
  },
  "jemiołuszki 6": {
   "result": null,
-  "ts": 1786122739.9753077
+  "ts": 1796673045.658465
  },
  "rva:51.2811,22.4983": {
   "result": {
@@ -18785,7 +18785,7 @@
  },
  "osiedle paderewskiego": {
   "result": null,
-  "ts": 1796066809.9731245
+  "ts": 1796673040.4095144
  },
  "nefrytowa": {
   "result": {
@@ -19090,5 +19090,49 @@
  "krańcowa 109": {
   "result": null,
   "ts": 1796597438.6215684
+ },
+ "paganiniego 2": {
+  "result": null,
+  "ts": 1796673042.9494534
+ },
+ "plażowa 8": {
+  "result": null,
+  "ts": 1796673044.399841
+ },
+ "polnej": {
+  "result": {
+   "lat": 51.2389823,
+   "lon": 22.5833845,
+   "name": "Polna"
+  },
+  "ts": 1796673048.7781637
+ },
+ "bluszczowa bez pośredników": {
+  "result": null,
+  "ts": 1796673050.1893926
+ },
+ "rva:51.2182,22.5547": {
+  "result": {
+   "road": "Inżynierska",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796673051.4729612
+ },
+ "rva:51.2236,22.5574": {
+  "result": {
+   "road": "Nowy Świat",
+   "district": "Dziesiąta",
+   "city": "Lublin"
+  },
+  "ts": 1796673052.8598669
+ },
+ "rva:51.2160,22.6273": {
+  "result": {
+   "road": "Generała Witolda Urbanowicza",
+   "district": "Kośminek",
+   "city": "Lublin"
+  },
+  "ts": 1796673054.1251898
  }
 }
