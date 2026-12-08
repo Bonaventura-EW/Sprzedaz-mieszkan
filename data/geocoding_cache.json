@@ -19134,5 +19134,37 @@
    "city": "Lublin"
   },
   "ts": 1796673054.1251898
+ },
+ "daliowa 19": {
+  "result": null,
+  "ts": 1796755370.774547
+ },
+ "odlewnicza 11": {
+  "result": null,
+  "ts": 1796755372.3241844
+ },
+ "mikołaja reja": {
+  "result": {
+   "lat": 51.2101052,
+   "lon": 22.579581,
+   "name": "Mikołaja Reja"
+  },
+  "ts": 1796755373.721278
+ },
+ "rva:51.2670,22.5257": {
+  "result": {
+   "road": null,
+   "district": "Sławin",
+   "city": "Lublin"
+  },
+  "ts": 1796755375.3162677
+ },
+ "rva:51.2527,22.5087": {
+  "result": {
+   "road": "Grabowa",
+   "district": "Sławinek",
+   "city": "Lublin"
+  },
+  "ts": 1796755376.5945585
  }
 }
