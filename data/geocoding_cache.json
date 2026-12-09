@@ -8289,7 +8289,7 @@
  },
  "kwitnącej": {
   "result": null,
-  "ts": 1796179916.1702077
+  "ts": 1796850932.6101286
  },
  "rva:51.2732,22.5050": {
   "result": {
@@ -14537,7 +14537,7 @@
  },
  "zamojska 39": {
   "result": null,
-  "ts": 1796179929.91095
+  "ts": 1796850946.293545
  },
  "rva:51.2239,22.4979": {
   "result": {
@@ -15011,7 +15011,7 @@
  },
  "turkuso": {
   "result": null,
-  "ts": 1796179925.55769
+  "ts": 1796850941.267457
  },
  "rva:51.2326,22.4924": {
   "result": {
@@ -15987,7 +15987,7 @@
  },
  "cicha 4": {
   "result": null,
-  "ts": 1796179928.6051664
+  "ts": 1796850944.5941637
  },
  "mieczysławy ćwiklińskiej": {
   "result": {
@@ -16272,7 +16272,7 @@
  },
  "gospodarcza 22": {
   "result": null,
-  "ts": 1796179919.4192069
+  "ts": 1796850935.5904653
  },
  "rva:51.2161,22.6935": {
   "result": {
@@ -16832,7 +16832,7 @@
  },
  "kasztelańska 29": {
   "result": null,
-  "ts": 1796179920.9958353
+  "ts": 1796850936.8363376
  },
  "brata alberta": {
   "result": {
@@ -17220,7 +17220,7 @@
  },
  "niepodległości 5": {
   "result": null,
-  "ts": 1796179922.8476477
+  "ts": 1796850938.4518304
  },
  "rva:51.2759,22.5907": {
   "result": {
@@ -17496,7 +17496,7 @@
  },
  "kard. stefana wyszyńskiego": {
   "result": null,
-  "ts": 1796179940.3063955
+  "ts": 1796850953.5284867
  },
  "rva:51.2212,22.5743": {
   "result": {
@@ -17868,7 +17868,7 @@
  },
  "wileńskiejprzystanki": {
   "result": null,
-  "ts": 1796179924.3853931
+  "ts": 1796850939.950294
  },
  "ogrodowej": {
   "result": {
@@ -18201,7 +18201,7 @@
  },
  "tomasz zana": {
   "result": null,
-  "ts": 1796179926.8941336
+  "ts": 1796850942.8207107
  },
  "rva:51.2065,22.5445": {
   "result": {
@@ -18473,7 +18473,7 @@
  },
  "swidnik|henryka wolińskiego": {
   "result": null,
-  "ts": 1796179917.7653992
+  "ts": 1796850933.9343343
  },
  "karkonoska": {
   "result": {
@@ -19166,5 +19166,57 @@
    "city": "Lublin"
   },
   "ts": 1796755376.5945585
+ },
+ "swidnik|środkowej": {
+  "result": {
+   "lat": 51.2202778,
+   "lon": 22.6960187,
+   "name": "Środkowa"
+  },
+  "ts": 1796850948.9701073
+ },
+ "gen. michała kruka": {
+  "result": {
+   "lat": 51.2427391,
+   "lon": 22.4984743,
+   "name": "Generała Michała Kruka"
+  },
+  "ts": 1796850950.5044715
+ },
+ "wincentego witosa 10": {
+  "result": null,
+  "ts": 1796850951.984453
+ },
+ "rva:51.2103,22.6624": {
+  "result": {
+   "road": "Aleja Jana Pawła II",
+   "district": null,
+   "city": "Świdnik"
+  },
+  "ts": 1796850955.0359087
+ },
+ "rva:51.2427,22.4985": {
+  "result": {
+   "road": "Generała Michała Kruka",
+   "district": "Konstantynów",
+   "city": "Lublin"
+  },
+  "ts": 1796850956.4319158
+ },
+ "rva:51.2422,22.4986": {
+  "result": {
+   "road": "Generała Michała Kruka",
+   "district": "Konstantynów",
+   "city": "Lublin"
+  },
+  "ts": 1796850957.7943404
+ },
+ "rva:51.2766,22.5807": {
+  "result": {
+   "road": "Cynamonowa",
+   "district": "Ponikwoda",
+   "city": "Lublin"
+  },
+  "ts": 1796850959.3288064
  }
 }
