@@ -5697,7 +5697,7 @@
  },
  "grabskiego 23a": {
   "result": null,
-  "ts": 1782141348.2474892
+  "ts": 1796943577.3269024
  },
  "stefana kisielewskiego": {
   "result": {
@@ -15175,7 +15175,7 @@
  },
  "pana tadeusza 4": {
   "result": null,
-  "ts": 1796283604.7096937
+  "ts": 1796943570.3190482
  },
  "swidnik|kalinowej": {
   "result": {
@@ -16240,11 +16240,11 @@
  },
  "wileńska-lsm": {
   "result": null,
-  "ts": 1796283594.232322
+  "ts": 1796943566.1879668
  },
  "wileńskiej-lsm": {
   "result": null,
-  "ts": 1796283595.7879875
+  "ts": 1796943567.583753
  },
  "radzyńskiej": {
   "result": {
@@ -18241,7 +18241,7 @@
  },
  "choiny 1": {
   "result": null,
-  "ts": 1796283603.1338336
+  "ts": 1796943569.0360382
  },
  "rva:51.2232,22.6125": {
   "result": {
@@ -18557,7 +18557,7 @@
  },
  "bychawskiej": {
   "result": null,
-  "ts": 1796283608.9126065
+  "ts": 1796943574.5462897
  },
  "rva:51.2469,22.5487": {
   "result": {
@@ -19218,5 +19218,65 @@
    "city": "Lublin"
   },
   "ts": 1796850959.3288064
+ },
+ "nowy świat 42": {
+  "result": null,
+  "ts": 1796943575.8370602
+ },
+ "wajdeloty 18": {
+  "result": null,
+  "ts": 1796943578.7451832
+ },
+ "aleja spółdzielczości pracy 47": {
+  "result": null,
+  "ts": 1796943580.0125387
+ },
+ "h. wolińskiego": {
+  "result": {
+   "lat": 51.2023768,
+   "lon": 22.5521686,
+   "name": "Henryka Wolińskiego"
+  },
+  "ts": 1796943581.2783356
+ },
+ "rva:51.1965,22.5412": {
+  "result": {
+   "road": "Księdza Ludwika Zalewskiego",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1796943582.6855764
+ },
+ "rva:51.2702,22.5508": {
+  "result": {
+   "road": "Wojciecha Żywnego",
+   "district": "Czechów Północny",
+   "city": "Lublin"
+  },
+  "ts": 1796943584.2083395
+ },
+ "rva:51.2531,22.5174": {
+  "result": {
+   "road": "Czeremchowa",
+   "district": "Sławinek",
+   "city": "Lublin"
+  },
+  "ts": 1796943585.5369709
+ },
+ "rva:51.2083,22.5358": {
+  "result": {
+   "road": "Parczewska",
+   "district": "Zemborzyce",
+   "city": "Lublin"
+  },
+  "ts": 1796943586.9930577
+ },
+ "rva:51.2547,22.5862": {
+  "result": {
+   "road": "Wołyńska",
+   "district": "Kalinowszczyzna",
+   "city": "Lublin"
+  },
+  "ts": 1796943588.4456553
  }
 }
