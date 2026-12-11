@@ -621,7 +621,7 @@
  },
  "gabriela narutowicza": {
   "result": null,
-  "ts": 1796374741.7246609
+  "ts": 1797032537.0293744
  },
  "granata": {
   "result": {
@@ -3401,7 +3401,7 @@
  },
  "marii curie-skłodowskiej": {
   "result": null,
-  "ts": 1796374749.1192117
+  "ts": 1797032544.4981976
  },
  "herbowa 8": {
   "result": null,
@@ -4281,7 +4281,7 @@
  },
  "migdałowa 4": {
   "result": null,
-  "ts": 1796426538.7328794
+  "ts": 1797032540.2484522
  },
  "bukowa": {
   "result": {
@@ -4441,7 +4441,7 @@
  },
  "racławickich": {
   "result": null,
-  "ts": 1796374750.2909932
+  "ts": 1797032547.5643506
  },
  "noskowskiego": {
   "result": {
@@ -4469,7 +4469,7 @@
  },
  "aleksandra czekanowskiego": {
   "result": null,
-  "ts": 1796374745.010051
+  "ts": 1797032538.549341
  },
  "krasińskiego": {
   "result": {
@@ -5449,7 +5449,7 @@
  },
  "chabrowa 2": {
   "result": null,
-  "ts": 1795627324.2704194
+  "ts": 1797032561.3169723
  },
  "ignacego daszyńskiego": {
   "result": {
@@ -15631,7 +15631,7 @@
  },
  "racławicka": {
   "result": null,
-  "ts": 1796374751.888618
+  "ts": 1797032557.6625428
  },
  "rva:51.2639,22.5765": {
   "result": {
@@ -15695,7 +15695,7 @@
  },
  "obrońców lublin": {
   "result": null,
-  "ts": 1796426540.3345425
+  "ts": 1797032546.0305853
  },
  "strażacka": {
   "result": {
@@ -15715,7 +15715,7 @@
  },
  "racławickie 40": {
   "result": null,
-  "ts": 1796426542.0072126
+  "ts": 1797032549.121921
  },
  "hugo kołłątaja": {
   "result": null,
@@ -16732,7 +16732,7 @@
  },
  "aleje racławickie 10": {
   "result": null,
-  "ts": 1796374753.476611
+  "ts": 1797032552.2874904
  },
  "balladyny 2": {
   "result": null,
@@ -17692,7 +17692,7 @@
  },
  "swidnik|krasińskiego": {
   "result": null,
-  "ts": 1796374754.6798277
+  "ts": 1797032553.5725245
  },
  "rva:51.2056,22.5519": {
   "result": {
@@ -17948,7 +17948,7 @@
  },
  "hotelowej": {
   "result": null,
-  "ts": 1796426545.1960835
+  "ts": 1797032556.1035666
  },
  "swidnik|hotelowej": {
   "result": {
@@ -19041,7 +19041,7 @@
  },
  "kusocińskiego": {
   "result": null,
-  "ts": 1796426546.5183194
+  "ts": 1797032558.9943955
  },
  "pączka": {
   "result": {
@@ -19278,5 +19278,57 @@
    "city": "Lublin"
   },
   "ts": 1796943588.4456553
+ },
+ "franciszka kleeberga 14": {
+  "result": null,
+  "ts": 1797032550.709318
+ },
+ "zachodniej": {
+  "result": {
+   "lat": 51.237082,
+   "lon": 22.5451518,
+   "name": "Zachodnia"
+  },
+  "ts": 1797032565.7763114
+ },
+ "turystyczna": {
+  "result": {
+   "lat": 51.2576832,
+   "lon": 22.6111803,
+   "name": "Turystyczna"
+  },
+  "ts": 1797032567.3204412
+ },
+ "rva:51.2485,22.5139": {
+  "result": {
+   "road": "Morwowa",
+   "district": "Konstantynów",
+   "city": "Lublin"
+  },
+  "ts": 1797032568.7514846
+ },
+ "rva:51.2371,22.5452": {
+  "result": {
+   "road": "Zachodnia",
+   "district": "Rury",
+   "city": "Lublin"
+  },
+  "ts": 1797032570.4501364
+ },
+ "rva:51.2577,22.6112": {
+  "result": {
+   "road": "Turystyczna",
+   "district": "Hajdów-Zadębie",
+   "city": "Lublin"
+  },
+  "ts": 1797032572.0296257
+ },
+ "rva:51.2158,22.5795": {
+  "result": {
+   "road": "Zemborzycka",
+   "district": "Dziesiąta",
+   "city": "Lublin"
+  },
+  "ts": 1797032573.6966503
  }
 }
