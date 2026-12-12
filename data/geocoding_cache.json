@@ -4269,7 +4269,7 @@
  },
  "gen. władysława sikorskiego": {
   "result": null,
-  "ts": 1796485566.0446312
+  "ts": 1797114178.846572
  },
  "cyruliczej": {
   "result": {
@@ -5113,7 +5113,7 @@
  },
  "garbarska 18a": {
   "result": null,
-  "ts": 1796485562.0826333
+  "ts": 1797114174.412207
  },
  "lędzian": {
   "result": {
@@ -5333,7 +5333,7 @@
  },
  "garbraska": {
   "result": null,
-  "ts": 1796485563.4025402
+  "ts": 1797114175.959615
  },
  "organowej": {
   "result": {
@@ -6853,7 +6853,7 @@
  },
  "kraśnickich": {
   "result": null,
-  "ts": 1796485560.4974332
+  "ts": 1797114172.8120515
  },
  "kredowa": {
   "result": {
@@ -7617,7 +7617,7 @@
  },
  "kwitnąca": {
   "result": null,
-  "ts": 1796485564.7599676
+  "ts": 1797114177.5147648
  },
  "altanowa": {
   "result": {
@@ -8093,7 +8093,7 @@
  },
  "gen. wł. sikorskiego": {
   "result": null,
-  "ts": 1796485567.6133394
+  "ts": 1797114180.4205809
  },
  "różanej": {
   "result": {
@@ -16528,7 +16528,7 @@
  },
  "przyjaźni 5": {
   "result": null,
-  "ts": 1796485570.6146493
+  "ts": 1797114188.0571418
  },
  "rva:51.2454,22.5109": {
   "result": {
@@ -16748,7 +16748,7 @@
  },
  "bolesława stachonia": {
   "result": null,
-  "ts": 1796485578.2247958
+  "ts": 1797114186.3893666
  },
  "stachonia": {
   "result": null,
@@ -17132,11 +17132,11 @@
  },
  "kompozytor": {
   "result": null,
-  "ts": 1796485572.1358137
+  "ts": 1797114181.5844426
  },
  "kaczyńskiego": {
   "result": null,
-  "ts": 1796485573.7333012
+  "ts": 1797114183.2039678
  },
  "rva:51.2250,22.4845": {
   "result": {
@@ -17780,7 +17780,7 @@
  },
  "koncertowa 7": {
   "result": null,
-  "ts": 1796485575.3140373
+  "ts": 1797114184.8120933
  },
  "rva:51.2748,22.5454": {
   "result": {
@@ -17920,7 +17920,7 @@
  },
  "niepodległości 18": {
   "result": null,
-  "ts": 1794437177.8852425
+  "ts": 1797114189.3921223
  },
  "swidnik|kilińskiego": {
   "result": {
@@ -19330,5 +19330,21 @@
    "city": "Lublin"
   },
   "ts": 1797032573.6966503
+ },
+ "michała generała kruka": {
+  "result": {
+   "lat": 51.2427391,
+   "lon": 22.4984743,
+   "name": "Generała Michała Kruka"
+  },
+  "ts": 1797114190.9900436
+ },
+ "rva:51.2199,22.7022": {
+  "result": {
+   "road": "Niepodległości",
+   "district": null,
+   "city": "Świdnik"
+  },
+  "ts": 1797114192.2104886
  }
 }
