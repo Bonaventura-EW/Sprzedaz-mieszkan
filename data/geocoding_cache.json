@@ -3048,8 +3048,12 @@
   "ts": 1782111895.6803317
  },
  "turkusowa 10": {
-  "result": null,
-  "ts": 1796597434.262371
+  "result": {
+   "lat": 51.2236392,
+   "lon": 22.5125741,
+   "name": "Turkusowa"
+  },
+  "ts": 1797234011.7589257
  },
  "jana sawy": {
   "result": {
@@ -3541,7 +3545,7 @@
  },
  "zbigniewa herberta 6": {
   "result": null,
-  "ts": 1796597437.1451337
+  "ts": 1797234014.9759934
  },
  "montażowa": {
   "result": {
@@ -17892,7 +17896,7 @@
  },
  "garbarska 18": {
   "result": null,
-  "ts": 1795016866.3016906
+  "ts": 1797234016.3758154
  },
  "rva:51.2551,22.5509": {
   "result": {
@@ -18769,7 +18773,7 @@
  },
  "wolińskiego 31": {
   "result": null,
-  "ts": 1796597435.64452
+  "ts": 1797234013.3602574
  },
  "jemiołowa 1": {
   "result": null,
@@ -19346,5 +19350,13 @@
    "city": "Świdnik"
   },
   "ts": 1797114192.2104886
+ },
+ "ludomira michała rogowskiego": {
+  "result": {
+   "lat": 51.2577134,
+   "lon": 22.5408091,
+   "name": "Ludomira Michała Rogowskiego"
+  },
+  "ts": 1797234017.6678698
  }
 }
