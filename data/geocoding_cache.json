@@ -5425,7 +5425,7 @@
  },
  "dolnej panny marii": {
   "result": null,
-  "ts": 1792785621.097984
+  "ts": 1797255823.2002788
  },
  "dolna marii panny": {
   "result": {
@@ -16344,7 +16344,7 @@
  },
  "racławickiej": {
   "result": null,
-  "ts": 1796283601.5746977
+  "ts": 1797255827.2713022
  },
  "juliusza słowackiego": {
   "result": {
@@ -19358,5 +19358,17 @@
    "name": "Ludomira Michała Rogowskiego"
   },
   "ts": 1797234017.6678698
+ },
+ "dolna panny mariina": {
+  "result": null,
+  "ts": 1797255821.7324834
+ },
+ "rva:51.2250,22.5073": {
+  "result": {
+   "road": "Perłowa",
+   "district": "Czuby Południowe",
+   "city": "Lublin"
+  },
+  "ts": 1797255828.9012454
  }
 }
