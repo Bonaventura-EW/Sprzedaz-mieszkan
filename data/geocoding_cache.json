@@ -19386,5 +19386,21 @@
    "city": "Świdnik"
   },
   "ts": 1797388050.3519244
+ },
+ "stefana roweckiego": {
+  "result": {
+   "lat": 51.2081952,
+   "lon": 22.6012671,
+   "name": "Stefana Roweckiego"
+  },
+  "ts": 1797407128.780365
+ },
+ "rva:51.2082,22.6013": {
+  "result": {
+   "road": "Stefana Roweckiego",
+   "district": "Kośminek",
+   "city": "Lublin"
+  },
+  "ts": 1797407130.1528003
  }
 }
