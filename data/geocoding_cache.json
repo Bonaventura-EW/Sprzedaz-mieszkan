@@ -3081,7 +3081,7 @@
  },
  "józefa piłsudskiego": {
   "result": null,
-  "ts": 1796374743.389299
+  "ts": 1797428111.387271
  },
  "józefa śliwińskiego": {
   "result": {
@@ -19402,5 +19402,21 @@
    "city": "Lublin"
   },
   "ts": 1797407130.1528003
+ },
+ "rva:51.2623,22.5497": {
+  "result": {
+   "road": "Aleja Mieczysława Smorawińskiego",
+   "district": "Czechów Południowy",
+   "city": "Lublin"
+  },
+  "ts": 1797428112.6747823
+ },
+ "rva:51.2015,22.5525": {
+  "result": {
+   "road": "Henryka Wolińskiego",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1797428114.4058204
  }
 }
