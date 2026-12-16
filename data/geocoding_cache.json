@@ -19378,5 +19378,13 @@
  "pogodna 30": {
   "result": null,
   "ts": 1797341913.5976913
+ },
+ "rva:51.2109,22.7222": {
+  "result": {
+   "road": "Krępiecka",
+   "district": "Osiedle Kusocińskiego",
+   "city": "Świdnik"
+  },
+  "ts": 1797388050.3519244
  }
 }
