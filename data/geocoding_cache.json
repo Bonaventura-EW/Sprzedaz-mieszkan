@@ -19418,5 +19418,13 @@
    "city": "Lublin"
   },
   "ts": 1797428114.4058204
+ },
+ "rva:51.2452,22.5604": {
+  "result": {
+   "road": "Prezydenta Gabriela Narutowicza",
+   "district": "Śródmieście",
+   "city": "Lublin"
+  },
+  "ts": 1797441770.9782486
  }
 }
