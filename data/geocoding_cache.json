@@ -8293,7 +8293,7 @@
  },
  "kwitnącej": {
   "result": null,
-  "ts": 1796850932.6101286
+  "ts": 1797513659.3587801
  },
  "rva:51.2732,22.5050": {
   "result": {
@@ -14541,7 +14541,7 @@
  },
  "zamojska 39": {
   "result": null,
-  "ts": 1796850946.293545
+  "ts": 1797513680.562193
  },
  "rva:51.2239,22.4979": {
   "result": {
@@ -14899,7 +14899,7 @@
  },
  "jana samsonowicza 65": {
   "result": null,
-  "ts": 1788785030.8467548
+  "ts": 1797513681.9938219
  },
  "sławinkowska": {
   "result": {
@@ -15991,7 +15991,7 @@
  },
  "cicha 4": {
   "result": null,
-  "ts": 1796850944.5941637
+  "ts": 1797513679.2111397
  },
  "mieczysławy ćwiklińskiej": {
   "result": {
@@ -16276,7 +16276,7 @@
  },
  "gospodarcza 22": {
   "result": null,
-  "ts": 1796850935.5904653
+  "ts": 1797513672.8665538
  },
  "rva:51.2161,22.6935": {
   "result": {
@@ -16836,7 +16836,7 @@
  },
  "kasztelańska 29": {
   "result": null,
-  "ts": 1796850936.8363376
+  "ts": 1797513674.297017
  },
  "brata alberta": {
   "result": {
@@ -17224,7 +17224,7 @@
  },
  "niepodległości 5": {
   "result": null,
-  "ts": 1796850938.4518304
+  "ts": 1797513675.6545203
  },
  "rva:51.2759,22.5907": {
   "result": {
@@ -17500,7 +17500,7 @@
  },
  "kard. stefana wyszyńskiego": {
   "result": null,
-  "ts": 1796850953.5284867
+  "ts": 1797513686.5383327
  },
  "rva:51.2212,22.5743": {
   "result": {
@@ -18205,7 +18205,7 @@
  },
  "tomasz zana": {
   "result": null,
-  "ts": 1796850942.8207107
+  "ts": 1797513677.0472295
  },
  "rva:51.2065,22.5445": {
   "result": {
@@ -18265,7 +18265,7 @@
  },
  "gen. stefana roweckiego \"grota\"": {
   "result": null,
-  "ts": 1795042790.3731275
+  "ts": 1797513683.4581487
  },
  "rva:51.2535,22.5784": {
   "result": {
@@ -18477,7 +18477,7 @@
  },
  "swidnik|henryka wolińskiego": {
   "result": null,
-  "ts": 1796850933.9343343
+  "ts": 1797513671.5544584
  },
  "karkonoska": {
   "result": {
@@ -19426,5 +19426,25 @@
    "city": "Lublin"
   },
   "ts": 1797441770.9782486
+ },
+ "prezydenta lecha kaczyńskiego": {
+  "result": null,
+  "ts": 1797513684.8221047
+ },
+ "rva:51.2625,22.5996": {
+  "result": {
+   "road": "Ignacego Daszyńskiego",
+   "district": "Kalinowszczyzna",
+   "city": "Lublin"
+  },
+  "ts": 1797513688.0111969
+ },
+ "rva:51.2158,22.7161": {
+  "result": {
+   "road": "Generała Stefana \"Grota\" Roweckiego",
+   "district": "Nowy Krępiec",
+   "city": "Świdnik"
+  },
+  "ts": 1797513689.3224044
  }
 }
