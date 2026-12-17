@@ -19446,5 +19446,37 @@
    "city": "Świdnik"
   },
   "ts": 1797513689.3224044
+ },
+ "mieczysława romanowskiego": {
+  "result": {
+   "lat": 51.2419159,
+   "lon": 22.5011177,
+   "name": "Mieczysława Romanowskiego"
+  },
+  "ts": 1797539956.4913619
+ },
+ "rva:51.2407,22.5010": {
+  "result": {
+   "road": "Leona Frankowskiego",
+   "district": "Konstantynów",
+   "city": "Lublin"
+  },
+  "ts": 1797539957.845971
+ },
+ "rva:51.2419,22.5011": {
+  "result": {
+   "road": "Mieczysława Romanowskiego",
+   "district": "Konstantynów",
+   "city": "Lublin"
+  },
+  "ts": 1797539959.2902167
+ },
+ "rva:51.2406,22.5563": {
+  "result": {
+   "road": "Antoniego Szczerbowskiego",
+   "district": "Śródmieście",
+   "city": "Lublin"
+  },
+  "ts": 1797539960.9323254
  }
 }
