@@ -19494,5 +19494,13 @@
    "city": "Świdnik"
   },
   "ts": 1797665933.7951708
+ },
+ "rva:51.2353,22.4982": {
+  "result": {
+   "road": "Husarska",
+   "district": "Czuby Północne",
+   "city": "Lublin"
+  },
+  "ts": 1797710035.905908
  }
 }
