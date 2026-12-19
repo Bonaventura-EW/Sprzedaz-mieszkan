@@ -621,7 +621,7 @@
  },
  "gabriela narutowicza": {
   "result": null,
-  "ts": 1797032537.0293744
+  "ts": 1797665914.4022045
  },
  "granata": {
   "result": {
@@ -3405,7 +3405,7 @@
  },
  "marii curie-skłodowskiej": {
   "result": null,
-  "ts": 1797032544.4981976
+  "ts": 1797665932.126078
  },
  "herbowa 8": {
   "result": null,
@@ -4285,7 +4285,7 @@
  },
  "migdałowa 4": {
   "result": null,
-  "ts": 1797032540.2484522
+  "ts": 1797665917.2731884
  },
  "bukowa": {
   "result": {
@@ -4445,7 +4445,7 @@
  },
  "racławickich": {
   "result": null,
-  "ts": 1797032547.5643506
+  "ts": 1797665920.4086037
  },
  "noskowskiego": {
   "result": {
@@ -4473,7 +4473,7 @@
  },
  "aleksandra czekanowskiego": {
   "result": null,
-  "ts": 1797032538.549341
+  "ts": 1797665915.9856637
  },
  "krasińskiego": {
   "result": {
@@ -15635,7 +15635,7 @@
  },
  "racławicka": {
   "result": null,
-  "ts": 1797032557.6625428
+  "ts": 1797665927.1246326
  },
  "rva:51.2639,22.5765": {
   "result": {
@@ -15699,7 +15699,7 @@
  },
  "obrońców lublin": {
   "result": null,
-  "ts": 1797032546.0305853
+  "ts": 1797665918.8537357
  },
  "strażacka": {
   "result": {
@@ -15719,7 +15719,7 @@
  },
  "racławickie 40": {
   "result": null,
-  "ts": 1797032549.121921
+  "ts": 1797665921.6479096
  },
  "hugo kołłątaja": {
   "result": null,
@@ -17696,7 +17696,7 @@
  },
  "swidnik|krasińskiego": {
   "result": null,
-  "ts": 1797032553.5725245
+  "ts": 1797665922.8064952
  },
  "rva:51.2056,22.5519": {
   "result": {
@@ -17952,7 +17952,7 @@
  },
  "hotelowej": {
   "result": null,
-  "ts": 1797032556.1035666
+  "ts": 1797665925.5485222
  },
  "swidnik|hotelowej": {
   "result": {
@@ -19045,7 +19045,7 @@
  },
  "kusocińskiego": {
   "result": null,
-  "ts": 1797032558.9943955
+  "ts": 1797665928.3027322
  },
  "pączka": {
   "result": {
@@ -19486,5 +19486,13 @@
    "name": "Sosnowa"
   },
   "ts": 1797598654.964303
+ },
+ "rva:51.2187,22.7015": {
+  "result": {
+   "road": "Plac Konstytucji 3 Maja",
+   "district": null,
+   "city": "Świdnik"
+  },
+  "ts": 1797665933.7951708
  }
 }
