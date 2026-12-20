@@ -5105,7 +5105,7 @@
  },
  "piłudskiego": {
   "result": null,
-  "ts": 1797190624.6912897
+  "ts": 1797797424.499173
  },
  "pozytywistów": {
   "result": {
@@ -19502,5 +19502,13 @@
    "city": "Lublin"
   },
   "ts": 1797710035.905908
+ },
+ "jana hempla": {
+  "result": {
+   "lat": 51.2463866,
+   "lon": 22.5584904,
+   "name": "Zesłańców Sybiru"
+  },
+  "ts": 1797797425.9433424
  }
 }
