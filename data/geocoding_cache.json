@@ -3545,7 +3545,7 @@
  },
  "zbigniewa herberta 6": {
   "result": null,
-  "ts": 1797234014.9759934
+  "ts": 1797860338.0227087
  },
  "montażowa": {
   "result": {
@@ -19518,5 +19518,29 @@
    "city": "Lublin"
   },
   "ts": 1797838372.7074764
+ },
+ "porzeczkowa": {
+  "result": {
+   "lat": 51.2677603,
+   "lon": 22.5794289,
+   "name": "Porzeczkowa"
+  },
+  "ts": 1797860339.6205907
+ },
+ "rva:51.2072,22.5425": {
+  "result": {
+   "road": "Eugeniusza Romera",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1797860340.8659444
+ },
+ "rva:51.2677,22.5796": {
+  "result": {
+   "road": "Porzeczkowa",
+   "district": "Ponikwoda",
+   "city": "Lublin"
+  },
+  "ts": 1797860342.2605557
  }
 }
