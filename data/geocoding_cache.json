@@ -19562,5 +19562,13 @@
    "city": "Lublin"
   },
   "ts": 1797867657.5262265
+ },
+ "rva:51.1993,22.5480": {
+  "result": {
+   "road": "Jacka Woronieckiego",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1797881656.51943
  }
 }
