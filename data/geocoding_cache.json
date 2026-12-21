@@ -5425,7 +5425,7 @@
  },
  "dolnej panny marii": {
   "result": null,
-  "ts": 1797255823.2002788
+  "ts": 1797867648.3456335
  },
  "dolna marii panny": {
   "result": {
@@ -16344,7 +16344,7 @@
  },
  "racławickiej": {
   "result": null,
-  "ts": 1797255827.2713022
+  "ts": 1797867654.6443272
  },
  "juliusza słowackiego": {
   "result": {
@@ -19361,7 +19361,7 @@
  },
  "dolna panny mariina": {
   "result": null,
-  "ts": 1797255821.7324834
+  "ts": 1797867646.821519
  },
  "rva:51.2250,22.5073": {
   "result": {
@@ -19542,5 +19542,25 @@
    "city": "Lublin"
   },
   "ts": 1797860342.2605557
+ },
+ "***": {
+  "result": null,
+  "ts": 1797867645.590479
+ },
+ "jaskółcza": {
+  "result": {
+   "lat": 51.2285446,
+   "lon": 22.6021838,
+   "name": "Jaskółcza"
+  },
+  "ts": 1797867656.0905135
+ },
+ "rva:51.2285,22.6022": {
+  "result": {
+   "road": "Jaskółcza",
+   "district": "Bronowice",
+   "city": "Lublin"
+  },
+  "ts": 1797867657.5262265
  }
 }
