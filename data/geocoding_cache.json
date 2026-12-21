@@ -19570,5 +19570,13 @@
    "city": "Lublin"
   },
   "ts": 1797881656.51943
+ },
+ "ks.ludwika zalewskiego": {
+  "result": {
+   "lat": 51.1968407,
+   "lon": 22.5428684,
+   "name": "Księdza Ludwika Zalewskiego"
+  },
+  "ts": 1797894382.9804504
  }
 }
