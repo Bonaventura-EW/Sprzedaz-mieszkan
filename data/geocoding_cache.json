@@ -15015,7 +15015,7 @@
  },
  "turkuso": {
   "result": null,
-  "ts": 1796850941.267457
+  "ts": 1797947234.8314111
  },
  "rva:51.2326,22.4924": {
   "result": {
@@ -19578,5 +19578,53 @@
    "name": "Księdza Ludwika Zalewskiego"
   },
   "ts": 1797894382.9804504
+ },
+ "goździkowa": {
+  "result": {
+   "lat": 51.2801917,
+   "lon": 22.5836467,
+   "name": "Goździkowa"
+  },
+  "ts": 1797947233.2682571
+ },
+ "michała wójtowicza": {
+  "result": {
+   "lat": 51.2637517,
+   "lon": 22.5412269,
+   "name": "Emila Czaplińskiego"
+  },
+  "ts": 1797947235.9897137
+ },
+ "rva:51.2802,22.5836": {
+  "result": {
+   "road": "Goździkowa",
+   "district": "Ponikwoda",
+   "city": "Lublin"
+  },
+  "ts": 1797947237.7078469
+ },
+ "rva:51.2638,22.5412": {
+  "result": {
+   "road": "Emila Czaplińskiego",
+   "district": "Czechów Południowy",
+   "city": "Lublin"
+  },
+  "ts": 1797947239.4423099
+ },
+ "rva:51.2419,22.5861": {
+  "result": {
+   "road": "Przyjaźni",
+   "district": "Tatary",
+   "city": "Lublin"
+  },
+  "ts": 1797947240.7454023
+ },
+ "rva:51.2017,22.5527": {
+  "result": {
+   "road": "Henryka Wolińskiego",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1797947242.35114
  }
 }
