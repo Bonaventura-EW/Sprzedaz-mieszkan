@@ -19654,5 +19654,17 @@
    "city": "Lublin"
   },
   "ts": 1798033413.3237727
+ },
+ "wileńska 7": {
+  "result": null,
+  "ts": 1798054883.0086274
+ },
+ "rva:51.2745,22.5018": {
+  "result": {
+   "road": "Fiołkowa",
+   "district": "Sławin",
+   "city": "Lublin"
+  },
+  "ts": 1798054884.3089545
  }
 }
