@@ -3081,7 +3081,7 @@
  },
  "józefa piłsudskiego": {
   "result": null,
-  "ts": 1797428111.387271
+  "ts": 1798033408.775627
  },
  "józefa śliwińskiego": {
   "result": {
@@ -19634,5 +19634,25 @@
    "city": "Świdnik"
   },
   "ts": 1797968697.496111
+ },
+ "wikana residence kraśnicka": {
+  "result": null,
+  "ts": 1798033410.1078334
+ },
+ "rva:51.2123,22.5810": {
+  "result": {
+   "road": "Waleriana Łukasińskiego",
+   "district": "Dziesiąta",
+   "city": "Lublin"
+  },
+  "ts": 1798033411.6300752
+ },
+ "rva:51.2279,22.6013": {
+  "result": {
+   "road": "Droga Męczenników Majdanka",
+   "district": "Bronowice",
+   "city": "Lublin"
+  },
+  "ts": 1798033413.3237727
  }
 }
