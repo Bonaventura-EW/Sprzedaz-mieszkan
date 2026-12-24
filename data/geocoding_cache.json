@@ -8293,7 +8293,7 @@
  },
  "kwitnącej": {
   "result": null,
-  "ts": 1797513659.3587801
+  "ts": 1798119828.943556
  },
  "rva:51.2732,22.5050": {
   "result": {
@@ -14541,7 +14541,7 @@
  },
  "zamojska 39": {
   "result": null,
-  "ts": 1797513680.562193
+  "ts": 1798119835.824739
  },
  "rva:51.2239,22.4979": {
   "result": {
@@ -15991,7 +15991,7 @@
  },
  "cicha 4": {
   "result": null,
-  "ts": 1797513679.2111397
+  "ts": 1798119834.171815
  },
  "mieczysławy ćwiklińskiej": {
   "result": {
@@ -16276,7 +16276,7 @@
  },
  "gospodarcza 22": {
   "result": null,
-  "ts": 1797513672.8665538
+  "ts": 1798119830.5671332
  },
  "rva:51.2161,22.6935": {
   "result": {
@@ -17224,7 +17224,7 @@
  },
  "niepodległości 5": {
   "result": null,
-  "ts": 1797513675.6545203
+  "ts": 1798119832.250209
  },
  "rva:51.2759,22.5907": {
   "result": {
@@ -17500,7 +17500,7 @@
  },
  "kard. stefana wyszyńskiego": {
   "result": null,
-  "ts": 1797513686.5383327
+  "ts": 1798119842.860319
  },
  "rva:51.2212,22.5743": {
   "result": {
@@ -18265,7 +18265,7 @@
  },
  "gen. stefana roweckiego \"grota\"": {
   "result": null,
-  "ts": 1797513683.4581487
+  "ts": 1798119837.4077096
  },
  "rva:51.2535,22.5784": {
   "result": {
@@ -19429,7 +19429,7 @@
  },
  "prezydenta lecha kaczyńskiego": {
   "result": null,
-  "ts": 1797513684.8221047
+  "ts": 1798119838.6810596
  },
  "rva:51.2625,22.5996": {
   "result": {
@@ -19666,5 +19666,33 @@
    "city": "Lublin"
   },
   "ts": 1798054884.3089545
+ },
+ "pl. dworcowy": {
+  "result": {
+   "lat": 51.2317478,
+   "lon": 22.568258,
+   "name": "Plac Dworcowy"
+  },
+  "ts": 1798119840.2549043
+ },
+ "pl. tadeusza kościuszki": {
+  "result": null,
+  "ts": 1798119841.5353818
+ },
+ "rva:51.2207,22.7084": {
+  "result": {
+   "road": "Generała Leopolda Okulickiego",
+   "district": "Osiedle Wschód",
+   "city": "Świdnik"
+  },
+  "ts": 1798119844.4829328
+ },
+ "rva:51.2183,22.7025": {
+  "result": {
+   "road": "Niepodległości",
+   "district": null,
+   "city": "Świdnik"
+  },
+  "ts": 1798119845.7389672
  }
 }
