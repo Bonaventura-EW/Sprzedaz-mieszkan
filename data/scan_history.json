@@ -1,22 +1,6 @@
 {
  "scans": [
   {
-   "timestamp": "2026-09-22T21:45:54.016265+02:00",
-   "status": "completed",
-   "duration_s": 160.6,
-   "deactivated": 53,
-   "scraped_olx": 1044,
-   "scraped_otodom": 1868,
-   "new": 16,
-   "updated": 2896,
-   "skipped_removed": 0,
-   "active": 3124,
-   "active_dedup": 2346,
-   "with_coords": 2645,
-   "promoted": 41,
-   "total_in_db": 8077
-  },
-  {
    "timestamp": "2026-09-23T13:45:33.186653+02:00",
    "status": "completed",
    "duration_s": 158.6,
@@ -3199,6 +3183,30 @@
    "with_coords": 2491,
    "promoted": 28,
    "total_in_db": 12643
+  },
+  {
+   "timestamp": "2026-12-25T22:21:16.392150+01:00",
+   "status": "completed",
+   "duration_s": 103.7,
+   "deactivated": 5,
+   "scraped_olx": 806,
+   "scraped_otodom": 1855,
+   "new": 1,
+   "updated": 2660,
+   "skipped_removed": 0,
+   "active": 2844,
+   "active_dedup": 2219,
+   "with_coords": 2487,
+   "promoted": 28,
+   "total_in_db": 12644,
+   "incomplete_sources": [
+    "olx"
+   ],
+   "failed_pages": [
+    "swidnik/2",
+    "swidnik/3",
+    "swidnik/4"
+   ]
   }
  ]
 }
