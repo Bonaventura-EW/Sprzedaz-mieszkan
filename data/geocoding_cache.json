@@ -5701,7 +5701,7 @@
  },
  "grabskiego 23a": {
   "result": null,
-  "ts": 1797579354.4740915
+  "ts": 1798206422.1338677
  },
  "stefana kisielewskiego": {
   "result": {
@@ -18245,7 +18245,7 @@
  },
  "choiny 1": {
   "result": null,
-  "ts": 1797579349.441834
+  "ts": 1798206419.3737206
  },
  "rva:51.2232,22.6125": {
   "result": {
@@ -19225,7 +19225,7 @@
  },
  "nowy świat 42": {
   "result": null,
-  "ts": 1797579353.0618784
+  "ts": 1798206420.6566076
  },
  "wajdeloty 18": {
   "result": null,
@@ -19694,5 +19694,13 @@
    "city": "Świdnik"
   },
   "ts": 1798119845.7389672
+ },
+ "swidnik|czereśniowa": {
+  "result": {
+   "lat": 51.2175597,
+   "lon": 22.6944627,
+   "name": "Czereśniowa"
+  },
+  "ts": 1798206423.4997897
  }
 }
