@@ -15179,7 +15179,7 @@
  },
  "pana tadeusza 4": {
   "result": null,
-  "ts": 1797579350.938787
+  "ts": 1798227187.045978
  },
  "swidnik|kalinowej": {
   "result": {
@@ -19702,5 +19702,21 @@
    "name": "Czereśniowa"
   },
   "ts": 1798206423.4997897
+ },
+ "jana sapiehy": {
+  "result": {
+   "lat": 51.2600908,
+   "lon": 22.5716281,
+   "name": "Jana Sapiehy"
+  },
+  "ts": 1798227185.4847538
+ },
+ "rva:51.2601,22.5716": {
+  "result": {
+   "road": "Jana Sapiehy",
+   "district": "Śródmieście",
+   "city": "Lublin"
+  },
+  "ts": 1798227188.6411362
  }
 }
