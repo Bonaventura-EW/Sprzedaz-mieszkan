@@ -19718,5 +19718,13 @@
    "city": "Lublin"
   },
   "ts": 1798227188.6411362
+ },
+ "rva:51.2388,22.5726": {
+  "result": {
+   "road": "Aleja Unii Lubelskiej",
+   "district": "Za Cukrownią",
+   "city": "Lublin"
+  },
+  "ts": 1798314231.5996592
  }
 }
