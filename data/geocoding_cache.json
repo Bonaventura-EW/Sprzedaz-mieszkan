@@ -4273,7 +4273,7 @@
  },
  "gen. władysława sikorskiego": {
   "result": null,
-  "ts": 1797752831.1140087
+  "ts": 1798378298.4593997
  },
  "cyruliczej": {
   "result": {
@@ -5117,7 +5117,7 @@
  },
  "garbarska 18a": {
   "result": null,
-  "ts": 1797752828.3362827
+  "ts": 1798378295.6628485
  },
  "lędzian": {
   "result": {
@@ -5337,7 +5337,7 @@
  },
  "garbraska": {
   "result": null,
-  "ts": 1797752829.4938567
+  "ts": 1798378297.0617602
  },
  "organowej": {
   "result": {
@@ -6857,7 +6857,7 @@
  },
  "kraśnickich": {
   "result": null,
-  "ts": 1797752827.112836
+  "ts": 1798378294.426692
  },
  "kredowa": {
   "result": {
@@ -7621,7 +7621,7 @@
  },
  "kwitnąca": {
   "result": null,
-  "ts": 1797752833.9097672
+  "ts": 1798378301.2774453
  },
  "altanowa": {
   "result": {
@@ -8097,7 +8097,7 @@
  },
  "gen. wł. sikorskiego": {
   "result": null,
-  "ts": 1797752832.35293
+  "ts": 1798378299.8831098
  },
  "różanej": {
   "result": {
@@ -16532,7 +16532,7 @@
  },
  "przyjaźni 5": {
   "result": null,
-  "ts": 1797752841.4660015
+  "ts": 1798378308.4196818
  },
  "rva:51.2454,22.5109": {
   "result": {
@@ -16752,7 +16752,7 @@
  },
  "bolesława stachonia": {
   "result": null,
-  "ts": 1797752839.8860369
+  "ts": 1798378306.9875998
  },
  "stachonia": {
   "result": null,
@@ -17136,11 +17136,11 @@
  },
  "kompozytor": {
   "result": null,
-  "ts": 1797752835.0822704
+  "ts": 1798378302.6682694
  },
  "kaczyńskiego": {
   "result": null,
-  "ts": 1797752836.6747518
+  "ts": 1798378304.1942756
  },
  "rva:51.2250,22.4845": {
   "result": {
@@ -17784,7 +17784,7 @@
  },
  "koncertowa 7": {
   "result": null,
-  "ts": 1797752838.3009331
+  "ts": 1798378305.6569562
  },
  "rva:51.2748,22.5454": {
   "result": {
@@ -17924,7 +17924,7 @@
  },
  "niepodległości 18": {
   "result": null,
-  "ts": 1797752842.916692
+  "ts": 1798378309.9884315
  },
  "swidnik|kilińskiego": {
   "result": {
@@ -19742,5 +19742,9 @@
    "city": "Lublin"
   },
   "ts": 1798357555.777874
+ },
+ "gen. s. skalskiego": {
+  "result": null,
+  "ts": 1798378311.4002414
  }
 }
