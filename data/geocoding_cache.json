@@ -19726,5 +19726,21 @@
    "city": "Lublin"
   },
   "ts": 1798314231.5996592
+ },
+ "łukasza rodakiewicza": {
+  "result": {
+   "lat": 51.1996857,
+   "lon": 22.545832,
+   "name": "Łukasza Rodakiewicza"
+  },
+  "ts": 1798357554.3329537
+ },
+ "rva:51.1997,22.5458": {
+  "result": {
+   "road": "Łukasza Rodakiewicza",
+   "district": "Wrotków",
+   "city": "Lublin"
+  },
+  "ts": 1798357555.777874
  }
 }
