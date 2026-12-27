@@ -19746,5 +19746,13 @@
  "gen. s. skalskiego": {
   "result": null,
   "ts": 1798378311.4002414
+ },
+ "generala michała kruka": {
+  "result": {
+   "lat": 51.2427391,
+   "lon": 22.4984743,
+   "name": "Generała Michała Kruka"
+  },
+  "ts": 1798400594.5847747
  }
 }
