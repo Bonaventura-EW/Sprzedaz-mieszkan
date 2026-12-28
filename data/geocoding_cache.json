@@ -5425,7 +5425,7 @@
  },
  "dolnej panny marii": {
   "result": null,
-  "ts": 1797867648.3456335
+  "ts": 1798476820.4797468
  },
  "dolna marii panny": {
   "result": {
@@ -16344,7 +16344,7 @@
  },
  "racławickiej": {
   "result": null,
-  "ts": 1797867654.6443272
+  "ts": 1798476824.6699064
  },
  "juliusza słowackiego": {
   "result": {
@@ -17832,7 +17832,7 @@
  },
  "gen. leopolda okulickiego": {
   "result": null,
-  "ts": 1794144899.1090317
+  "ts": 1798476828.6588783
  },
  "mackiewicza": {
   "result": {
@@ -18497,7 +18497,7 @@
  },
  "gen. l. okulickiego": {
   "result": null,
-  "ts": 1795542891.6859152
+  "ts": 1798476826.0563226
  },
  "rva:51.2804,22.5462": {
   "result": {
@@ -19285,7 +19285,7 @@
  },
  "franciszka kleeberga 14": {
   "result": null,
-  "ts": 1797032550.709318
+  "ts": 1798476818.0483346
  },
  "zachodniej": {
   "result": {
@@ -19361,7 +19361,7 @@
  },
  "dolna panny mariina": {
   "result": null,
-  "ts": 1797867646.821519
+  "ts": 1798476819.2566507
  },
  "rva:51.2250,22.5073": {
   "result": {
@@ -19754,5 +19754,21 @@
    "name": "Generała Michała Kruka"
   },
   "ts": 1798400594.5847747
+ },
+ "witolda urbanowicza": {
+  "result": {
+   "lat": 51.2170988,
+   "lon": 22.6273332,
+   "name": "Generała Witolda Urbanowicza"
+  },
+  "ts": 1798476827.2905226
+ },
+ "rva:51.2489,22.5903": {
+  "result": {
+   "road": "Aleja Tysiąclecia",
+   "district": "Kalinowszczyzna",
+   "city": "Lublin"
+  },
+  "ts": 1798476829.9922488
  }
 }
