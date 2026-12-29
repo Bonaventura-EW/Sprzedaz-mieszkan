@@ -19782,5 +19782,21 @@
  "cypriana godebskiego 1": {
   "result": null,
   "ts": 1798557047.5868983
+ },
+ "rozdroże": {
+  "result": {
+   "lat": 51.2369383,
+   "lon": 22.5874265,
+   "name": "Rozdroże"
+  },
+  "ts": 1798572942.9231532
+ },
+ "rva:51.2369,22.5874": {
+  "result": {
+   "road": "Rozdroże",
+   "district": "Bronowice",
+   "city": "Lublin"
+  },
+  "ts": 1798572944.2240329
  }
 }
