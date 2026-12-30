@@ -19798,5 +19798,21 @@
    "city": "Lublin"
   },
   "ts": 1798572944.2240329
+ },
+ "rva:51.2482,22.5462": {
+  "result": {
+   "road": "Aleje Racławickie",
+   "district": "Śródmieście",
+   "city": "Lublin"
+  },
+  "ts": 1798638074.1440868
+ },
+ "rva:51.2773,22.5876": {
+  "result": {
+   "road": "Bluszczowa",
+   "district": "Ponikwoda",
+   "city": "Lublin"
+  },
+  "ts": 1798638075.8301237
  }
 }
