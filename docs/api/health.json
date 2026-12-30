@@ -1,1 +1,1 @@
-{"status":"degraded","generated_at":"2026-12-30T14:41:19.126811+01:00","last_scan":"2026-12-30T14:39:40.951124+01:00","last_scan_status":"completed","hours_since_last_scan":0.0,"source_alerts":[{"source":"olx","kind":"partial","last_scraped":483,"consecutive_zero_scans":0,"recent_max_scraped":860,"scraped_ratio":0.56,"active_in_db":896}]}
+{"status":"ok","generated_at":"2026-12-30T15:30:30.927070+01:00","last_scan":"2026-12-30T15:28:50.903762+01:00","last_scan_status":"completed","hours_since_last_scan":0.0,"source_alerts":[]}
