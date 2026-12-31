@@ -19814,5 +19814,13 @@
    "city": "Lublin"
   },
   "ts": 1798638075.8301237
+ },
+ "rva:51.2773,22.5830": {
+  "result": {
+   "road": "Laurowa",
+   "district": "Ponikwoda",
+   "city": "Lublin"
+  },
+  "ts": 1798710248.2675326
  }
 }
