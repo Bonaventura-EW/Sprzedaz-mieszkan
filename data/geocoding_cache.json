@@ -19822,5 +19822,29 @@
    "city": "Lublin"
   },
   "ts": 1798710248.2675326
+ },
+ "ułanów 9": {
+  "result": null,
+  "ts": 1798724123.7110343
+ },
+ "aleja armii krajowej": {
+  "result": null,
+  "ts": 1798724126.772908
+ },
+ "armii krajowej": {
+  "result": {
+   "lat": 51.2306952,
+   "lon": 22.5127473,
+   "name": "Armii Krajowej"
+  },
+  "ts": 1798724128.2552366
+ },
+ "rva:51.2384,22.5083": {
+  "result": {
+   "road": null,
+   "district": "Konstantynów",
+   "city": "Lublin"
+  },
+  "ts": 1798724129.5720627
  }
 }
