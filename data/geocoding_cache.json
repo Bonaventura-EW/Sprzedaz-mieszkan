@@ -19870,5 +19870,25 @@
    "city": "Lublin"
   },
   "ts": 1798815957.2743192
+ },
+ "męczenników majdanka 26": {
+  "result": null,
+  "ts": 1798842008.8552349
+ },
+ "męczenników majdanka": {
+  "result": {
+   "lat": 51.23206,
+   "lon": 22.5889949,
+   "name": "Droga Męczenników Majdanka"
+  },
+  "ts": 1798842010.4303973
+ },
+ "rva:51.2321,22.5890": {
+  "result": {
+   "road": "Droga Męczenników Majdanka",
+   "district": "Kośminek",
+   "city": "Lublin"
+  },
+  "ts": 1798842011.8662531
  }
 }
