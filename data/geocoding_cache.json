@@ -5701,7 +5701,7 @@
  },
  "grabskiego 23a": {
   "result": null,
-  "ts": 1798206422.1338677
+  "ts": 1798815955.8048837
  },
  "stefana kisielewskiego": {
   "result": {
@@ -18245,7 +18245,7 @@
  },
  "choiny 1": {
   "result": null,
-  "ts": 1798206419.3737206
+  "ts": 1798815953.2640388
  },
  "rva:51.2232,22.6125": {
   "result": {
@@ -19225,7 +19225,7 @@
  },
  "nowy świat 42": {
   "result": null,
-  "ts": 1798206420.6566076
+  "ts": 1798815954.5373893
  },
  "wajdeloty 18": {
   "result": null,
@@ -19862,5 +19862,13 @@
    "city": "Lublin"
   },
   "ts": 1798810730.3168733
+ },
+ "rva:51.2647,22.5260": {
+  "result": {
+   "road": "Pergolowa",
+   "district": "Sławin",
+   "city": "Lublin"
+  },
+  "ts": 1798815957.2743192
  }
 }
